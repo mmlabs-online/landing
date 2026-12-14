@@ -60,7 +60,7 @@
       "summary": "Turns the who-sits-where spreadsheet into a living floor plan: seats mapped to network ports, devices tracked to owners, moves handled by request and approval.",
       "status": "in-development",
       "statusNote": "Phase 1 in progress",
-      "url": "https://seatmgt.mmlabs.online",
+      "url": "https://simap.mmlabs.online",
       "page": "pages/seatmgt.html",
       "problem": [
         "Seats are wired to specific network ports, and devices change hands. People take a second desk, lend a monitor or move across the room, and the tracking sheet is out of date the moment they do.",
